@@ -7,6 +7,7 @@ import swaggerSpec from './config/swagger';
 import eventRoutes from './routes/eventRoutes';
 import businessRoutes from './routes/businessRoutes';
 import User from './models/user';
+import messageRoutes from './routes/messagesRoutes';
 
 const app = express();
 const PORT = 3000;
@@ -72,3 +73,4 @@ mongoose.connect('mongodb://localhost:27017/NIGHTUP_BBDD')
 app.use('/api/user', userRoutes);
 app.use('/api/event', eventRoutes);
 app.use('/api/business', businessRoutes);
+app.use('/api/messages', messageRoutes);
